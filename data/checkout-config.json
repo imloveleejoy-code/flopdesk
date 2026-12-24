@@ -1,0 +1,19 @@
+{
+  "checkout_provider": "polar_or_lemon",
+  "provider_label": "Polar.sh / Lemon Squeezy",
+  "status": "coming_soon",
+  "checkout_url": null,
+  "pack": {
+    "id": "flopdesk-starter-pack",
+    "name": {
+      "en": "FlopDesk Starter Pack",
+      "ko": "FlopDesk 스타터 팩"
+    },
+    "price_range_usd": [9, 12],
+    "one_time": true
+  },
+  "notes": {
+    "en": "A one-time digital pack of all 10 tools — planned at $9–$12. Live per-call checkout for 4 tools is on Apify Store today.",
+    "ko": "도구 10개를 한 번에 담는 디지털 팩 — $9~$12 예정. 오늘 바로 결제되는 4종은 Apify Store에서 건당 결제할 수 있어요."
+  }
+}
