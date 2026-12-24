@@ -786,6 +786,42 @@ a { color: inherit; }
   text-align: center;
 }
 
+/* Review Collector $29 pack card (second pack slip) */
+.pack-feature { margin-top: 14px; }
+.pack-stub-rc { background: var(--sky-deep); color: var(--ink); }
+.pack-kicker {
+  margin: 0 0 4px;
+  font-family: var(--font-pixel);
+  font-weight: 700;
+  font-size: 10.5px;
+  letter-spacing: 0.1em;
+  color: #1c3557;
+  line-height: 1.3;
+}
+.pack-meta {
+  margin: 7px 0 0;
+  font-size: 12.5px;
+  font-weight: 600;
+  line-height: 1.45;
+  color: #3a3a3a;
+}
+.pack-link {
+  display: inline-block;
+  font-family: var(--font-body);
+  font-weight: 700;
+  font-size: 13px;
+  line-height: 1.3;
+  text-decoration: none;
+  color: var(--ink);
+  background: var(--cream);
+  border: 2px solid var(--ink);
+  box-shadow: 3px 3px 0 var(--ink);
+  padding: 8px 12px;
+  white-space: nowrap;
+}
+.pack-link:hover { background: var(--yellow-hi); }
+.pack-link:active { transform: translate(2px, 2px); box-shadow: 1px 1px 0 var(--ink); }
+
 /* --------------------------------------------------------------- footer */
 .desk-footer {
   position: relative;

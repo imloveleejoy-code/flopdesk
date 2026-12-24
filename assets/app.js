@@ -52,6 +52,15 @@
       "pack.price": "$9–$12 · planned",
       "pack.soon": "Coming soon — Polar.sh / Lemon Squeezy Checkout",
       "pack.buy": "Buy the pack ↗",
+      "rcp.stub": "NEW",
+      "rcp.kicker": "DIGITAL PACK · $29 ONE-TIME",
+      "rcp.title": "Review Collector — Compliance Starter Pack",
+      "rcp.desc": "Ask for honest reviews without buying stars, hiding complaints or risking a fine: a bilingual compliance guide, 60 copy-paste scripts, 3 printable QR cards and an offline checker you run on your own computer.",
+      "rcp.meta": "16 CFR Part 465 · RC-001–RC-016 · EN + KO · Not legal advice",
+      "rcp.price": "$29 · one-time",
+      "rcp.soon": "Coming soon — Polar review pending",
+      "rcp.buy": "Buy the pack for $29 ↗",
+      "rcp.detail": "View the pack →",
       "win.close": "Close window",
       "win.freeChip": "{n} FREE / DAY",
       "win.liveStatus": "LIVE · {n} free calls a day",
@@ -124,6 +133,15 @@
       "pack.price": "$9~$12 예정",
       "pack.soon": "곧 열림 — Polar.sh / Lemon Squeezy Checkout",
       "pack.buy": "팩 구매 ↗",
+      "rcp.stub": "NEW",
+      "rcp.kicker": "디지털 팩 · $29 1회 구매",
+      "rcp.title": "Review Collector — 컴플라이언스 스타터 팩",
+      "rcp.desc": "별점을 사지 않고, 불만을 숨기지 않고, 벌금 걱정 없이 정직한 후기를 부탁하세요: 영·한 컴플라이언스 가이드, 복사용 스크립트 60개, 인쇄용 QR 카드 3종, 내 컴퓨터에서 도는 오프라인 체커.",
+      "rcp.meta": "16 CFR Part 465 · RC-001~RC-016 · EN + KO · 법률 자문 아님",
+      "rcp.price": "$29 · 1회 구매",
+      "rcp.soon": "곧 열림 — Polar 심사 대기",
+      "rcp.buy": "팩 구매 $29 ↗",
+      "rcp.detail": "팩 보러가기 →",
       "win.close": "창 닫기",
       "win.freeChip": "하루 {n}회 무료",
       "win.liveStatus": "라이브 · 하루 {n}회 무료",
@@ -679,6 +697,25 @@
     }
   }
 
+  function renderReviewPackSlot() {
+    var slot = $("#rcp-slot");
+    if (!slot) return;
+    var pack = META.reviewCollectorPack || {};
+    var url = pack.checkout_url;
+    if (typeof url === "string" && url.indexOf("https://") === 0) {
+      slot.innerHTML = "";
+      var a = document.createElement("a");
+      a.className = "btn btn-yellow btn-sm pack-link";
+      a.href = url;
+      a.target = "_blank";
+      a.rel = "noopener";
+      a.textContent = t("rcp.buy");
+      slot.appendChild(a);
+    } else {
+      slot.textContent = t("rcp.soon");
+    }
+  }
+
   /* -------------------------------------------------------------- language */
   function applyLang(lang) {
     state.lang = lang === "ko" ? "ko" : "en";
@@ -693,6 +730,7 @@
       btn.setAttribute("aria-pressed", btn.getAttribute("data-lang-btn") === state.lang ? "true" : "false");
     });
     renderPackSlot();
+    renderReviewPackSlot();
     var langGroup = $(".lang-toggle");
     if (langGroup) langGroup.setAttribute("aria-label", t("lang.aria"));
     var nav = $(".mb-menu");
