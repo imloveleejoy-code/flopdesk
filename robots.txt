@@ -1,0 +1,5 @@
+# FlopDesk (Shop 02) — https://imloveleejoy-code.github.io/flopdesk/
+User-agent: *
+Allow: /
+
+Sitemap: https://imloveleejoy-code.github.io/flopdesk/sitemap.xml
