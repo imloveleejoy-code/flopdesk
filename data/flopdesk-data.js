@@ -41,6 +41,30 @@ window.FLOPDESK = {
         "en": "A one-time digital pack of all 10 tools — planned at $9–$12. Live per-call checkout for 4 tools is on Apify Store today.",
         "ko": "도구 10개를 한 번에 담는 디지털 팩 — $9~$12 예정. 오늘 바로 결제되는 4종은 Apify Store에서 건당 결제할 수 있어요."
       }
+    },
+    "reviewCollectorPack": {
+      "id": "review-collector-compliance-starter-pack",
+      "name": {
+        "en": "Review Collector — Compliance Starter Pack",
+        "ko": "Review Collector — 컴플라이언스 스타터 팩"
+      },
+      "short_name": {
+        "en": "Review Collector Pack",
+        "ko": "Review Collector 팩"
+      },
+      "price_usd": 29,
+      "one_time": true,
+      "checkout_provider": "polar",
+      "provider_label": "Polar.sh",
+      "status": "coming_soon",
+      "polar_review": "pending",
+      "checkout_url": null,
+      "detail_page": "review-collector-pack.html",
+      "preview_page": "preview/review-collector-qr-cards.html",
+      "notes": {
+        "en": "Coming soon — Polar review pending. No checkout link is live yet; the $29 price is fixed for launch.",
+        "ko": "곧 열림 — Polar 심사 대기 중. 아직 결제 링크는 없고, 출시 가격은 $29로 고정입니다."
+      }
     }
   },
   "tools": [
