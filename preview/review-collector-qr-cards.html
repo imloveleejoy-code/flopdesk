@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Preview — Printable QR Review Cards · Review Collector Pack</title>
+<meta name="description" content="Free preview of the Review Collector Compliance Starter Pack: one of the three printable QR review card designs (counter card, English and Korean). QR frames are blank placeholders. Not legal advice.">
+<style>
+  :root{
+    --ink:#111; --paper:#fffdf7; --hair:#c9c4b6; --yellow:#ffd400; --sky:#B4D4F2; --cream:#F4F1E4;
+    --serif: Georgia, "Times New Roman", "Nanum Myeongjo", "AppleMyungjo", Batang, serif;
+    --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", "Helvetica Neue", Arial, "Apple SD Gothic Neo", "Malgun Gothic", "Noto Sans KR", sans-serif;
+    --mono: ui-monospace, "SFMono-Regular", Menlo, Consolas, "Courier New", monospace;
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;padding:0}
+  body{
+    background:var(--cream); color:var(--ink); font-family:var(--sans); line-height:1.5;
+    background-image: radial-gradient(rgba(18,44,84,.10) 1px, transparent 1.2px); background-size:14px 14px;
+    -webkit-font-smoothing:antialiased;
+  }
+  .pv-head{
+    display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:8px 14px;
+    padding:12px 16px; background:var(--ink); color:#fff; font-size:12.5px;
+  }
+  .pv-head strong{font-size:13.5px; letter-spacing:.01em}
+  .pv-head .pv-tag{
+    background:var(--yellow); color:var(--ink); font-weight:800; font-size:10.5px;
+    letter-spacing:.1em; padding:3px 7px; text-transform:uppercase;
+  }
+  .pv-head a{color:var(--yellow); font-weight:700; text-decoration:none; border-bottom:1px solid rgba(255,212,0,.5)}
+  .pv-head a:hover{border-bottom-color:var(--yellow)}
+  .pv-wrap{max-width:820px; margin:0 auto; padding:18px 16px 24px}
+  .pv-lead{margin:0 0 16px; font-size:13.5px; color:#333; max-width:640px}
+  .pv-lead b{font-weight:800}
+  .pv-cards{display:flex; flex-wrap:wrap; gap:18px; justify-content:center}
+  .pv-col{display:flex; flex-direction:column; align-items:center; gap:6px}
+  .pv-cap{font-family:var(--mono); font-size:10.5px; letter-spacing:.08em; color:#555; text-transform:uppercase}
+
+  /* card (mirrors 03-Printable-QR-Review-Cards.html · Card 01) */
+  .pcard{
+    width:3.1in; height:4.65in; padding:.24in .24in .2in;
+    background:var(--paper); border:1.5pt solid var(--ink);
+    position:relative; overflow:hidden; display:flex; flex-direction:column;
+    box-shadow:4px 4px 0 rgba(17,17,17,.16);
+  }
+  .pcard .accent{position:absolute; left:0; top:0; bottom:0; width:.13in; background:var(--yellow); border-right:1.5pt solid var(--ink)}
+  .pcard .body{margin-left:.16in; display:flex; flex-direction:column; height:100%}
+  .pcard .topline{display:flex; justify-content:space-between; align-items:center; margin-bottom:10pt}
+  .pcard .kicker{font-weight:800; font-size:6.4pt; letter-spacing:.17em; text-transform:uppercase}
+  .pcard .num{font-family:var(--mono); font-weight:700; font-size:7pt; border:1pt solid var(--ink); padding:1.5pt 5pt}
+  .pcard h3{font-family:var(--serif); font-weight:700; font-size:22pt; line-height:1.07; letter-spacing:-.02em; margin:0 0 6pt}
+  .pcard .dek{font-size:9pt; line-height:1.45; margin:0 0 12pt; color:#2c2c2c}
+  .pcard .qr-row{display:flex; align-items:center; gap:11pt; flex:1 1 auto}
+  .pcard .qr-frame{
+    position:relative; width:1.42in; height:1.42in; flex:0 0 auto;
+    border:1pt dashed #6d6a5f; background:#fff;
+    display:flex; flex-direction:column; align-items:center; justify-content:center; gap:3pt; text-align:center;
+  }
+  .pcard .qr-frame::before,.pcard .qr-frame::after,.pcard .qr-frame .qc::before,.pcard .qr-frame .qc::after{
+    content:""; position:absolute; width:11pt; height:11pt; border-color:var(--ink); border-style:solid;
+  }
+  .pcard .qr-frame::before{top:-1pt;left:-1pt;border-width:2pt 0 0 2pt}
+  .pcard .qr-frame::after{top:-1pt;right:-1pt;border-width:2pt 2pt 0 0}
+  .pcard .qr-frame .qc{position:absolute; inset:0; pointer-events:none}
+  .pcard .qr-frame .qc::before{bottom:-1pt;left:-1pt;border-width:0 0 2pt 2pt}
+  .pcard .qr-frame .qc::after{bottom:-1pt;right:-1pt;border-width:0 2pt 2pt 0}
+  .pcard .qr-mark{font-weight:800; letter-spacing:.16em; font-size:7pt; color:#333}
+  .pcard .qr-sub{font-size:5.8pt; color:#5a574e; line-height:1.3; padding:0 4pt}
+  .pcard .scan-note{display:flex; flex-direction:column; gap:4pt}
+  .pcard .scan-note .big{font-family:var(--serif); font-size:12pt; line-height:1.15; margin:0}
+  .pcard .scan-note .arrow{font-size:16pt; line-height:1}
+  .pcard .scan-note .small{font-size:7pt; line-height:1.4; color:#444; margin:0}
+  .pcard .foot{
+    margin-top:10pt; padding-top:7pt; border-top:.75pt solid var(--hair);
+    display:flex; justify-content:space-between; align-items:baseline; gap:6pt;
+  }
+  .pcard .shop{font-family:var(--serif); font-weight:700; font-size:11pt; border-bottom:.75pt dashed rgba(17,17,17,.45); padding:0 2px; min-width:1in}
+  .pcard .fine{font-size:6pt; color:#555; text-align:right; line-height:1.35}
+  .pv-note{
+    margin:18px 0 0; padding:10px 12px; background:var(--paper); border:1.5px solid var(--ink);
+    border-left:5px solid var(--indigo, #3A2F8F); font-size:12px; line-height:1.6; color:#2a2a2a;
+  }
+  .pv-note b{font-weight:800}
+  @media (max-width:520px){
+    .pcard{zoom:.82}
+    .pv-cards{gap:12px}
+    .pv-wrap{padding:14px 12px 20px}
+  }
+  @media (max-width:380px){
+    .pcard{zoom:.74}
+  }
+</style>
+</head>
+<body>
+<header class="pv-head">
+  <div><span class="pv-tag">Free preview</span> &nbsp;<strong>Card 01 · Counter card</strong> — Review Collector Compliance Starter Pack</div>
+  <a href="../review-collector-pack.html" target="_top">← Back to the pack</a>
+</header>
+<main class="pv-wrap">
+  <p class="pv-lead"><b>One of the three card designs</b> included in the $29 pack (English + Korean, 4 × 6 in, 6 print-ready pages). The full file adds the receipt slip and the square table card, editable shop-name fields and print instructions. <b>QR frames are blank on purpose</b> — nothing here points to the wrong shop.</p>
+  <div class="pv-cards">
+    <div class="pv-col">
+      <article class="pcard" aria-label="Counter card — English">
+        <div class="accent"></div>
+        <div class="body">
+          <div class="topline"><span class="kicker">Review card · 01</span><span class="num">01</span></div>
+          <h3>How was your visit?</h3>
+          <p class="dek">Share your honest experience in about 15 seconds — it helps our small shop more than you know.</p>
+          <div class="qr-row">
+            <div class="qr-frame"><span class="qc"></span><span class="qr-mark">YOUR QR</span><span class="qr-sub">Google review or store review page</span></div>
+            <div class="scan-note">
+              <span class="kicker">Scan</span>
+              <p class="big">Point your<br>phone camera<br>here</p>
+              <span class="arrow" aria-hidden="true">→</span>
+              <p class="small">Tap the link that pops up.<br>No app needed.</p>
+            </div>
+          </div>
+          <div class="foot">
+            <span class="shop">Your shop name</span>
+            <span class="fine">Any honest review is welcome —<br>thank you.</span>
+          </div>
+        </div>
+      </article>
+      <span class="pv-cap">Counter card · EN</span>
+    </div>
+    <div class="pv-col">
+      <article class="pcard" lang="ko" aria-label="Counter card — 한국어">
+        <div class="accent"></div>
+        <div class="body">
+          <div class="topline"><span class="kicker">리뷰 카드 · 01</span><span class="num">01</span></div>
+          <h3>오늘 어떠셨나요?</h3>
+          <p class="dek">15초면 충분해요. 솔직한 경험을 들려주시면 작은 가게에 큰 힘이 됩니다.</p>
+          <div class="qr-row">
+            <div class="qr-frame"><span class="qc"></span><span class="qr-mark">QR</span><span class="qr-sub">Google 리뷰 또는 자사몰 후기 페이지</span></div>
+            <div class="scan-note">
+              <span class="kicker">스캔</span>
+              <p class="big">휴대폰<br>카메라를<br>여기로</p>
+              <span class="arrow" aria-hidden="true">→</span>
+              <p class="small">뜨는 링크를 누르면 끝.<br>앱 설치 필요 없어요.</p>
+            </div>
+          </div>
+          <div class="foot">
+            <span class="shop">가게 이름</span>
+            <span class="fine">어떤 별점이든 솔직한 후기라면<br>환영합니다 — 감사해요.</span>
+          </div>
+        </div>
+      </article>
+      <span class="pv-cap">카운터 카드 · KO</span>
+    </div>
+  </div>
+  <p class="pv-note"><b>Why it is worded this way:</b> the card asks for an <b>honest review with no incentive</b>, and every customer gets the same card — that is allowed on Google and on your own store. Never point it at Yelp (asking for Yelp reviews is prohibited). The paid pack includes the full compliance guide, 60 copy-paste messages and the offline compliance checker. <b>Not legal advice.</b></p>
+</main>
+</body>
+</html>
